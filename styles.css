@@ -1,0 +1,80 @@
+/* Global */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* Container */
+.container {
+  width: 100%;
+}
+
+/* Sections */
+.section {
+  position: relative;
+  background: #ddd;
+  border: 1px solid black;
+  padding: 40px 10px 10px 10px;
+  margin: 10px;
+  float: left;
+}
+
+/* Title box */
+.title {
+  position: absolute;
+  top: 0;
+  right: 0;
+  border: 1px solid black;
+  padding: 5px 15px;
+  font-weight: bold;
+}
+
+/* Different colors */
+.chicken {
+  background: #f4a261;
+}
+
+.beef {
+  background: #e76f51;
+  color: white;
+}
+
+.sushi {
+  background: #2a9d8f;
+  color: white;
+}
+
+/* Desktop (≥ 992px) */
+@media (min-width: 992px) {
+  .section {
+    width: 31%;
+  }
+}
+
+/* Tablet (768px – 991px) */
+@media (min-width: 768px) and (max-width: 991px) {
+  .section {
+    width: 48%;
+  }
+
+  .section:nth-child(3) {
+    width: 98%;
+  }
+}
+
+/* Mobile (≤ 767px) */
+@media (max-width: 767px) {
+  .section {
+    width: 100%;
+  }
+}
